@@ -1,6 +1,55 @@
 {
- "last_fetched_at": "2026-12-02T04:03:18.500995+00:00",
+ "last_fetched_at": "2026-12-03T08:44:44.286205+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "source": "SEC",
+   "published_date": "2026-12-02T18:15:00+00:00",
+   "summary": "The SEC published supplementary guidance on December 2, 2026, regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The guidance clarifies that advisers and clients can agree to not vote proxies, vote abstain, or adopt mirror or pass-through voting alternatives. It encourages advisers and clients to evaluate their proxy voting policies to ensure consistency with client objectives and fiduciary duties.",
+   "business_area": "公司治理與高階人員問責",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Advisers Act / Investment Company Act",
+     "reason": "The guidance addresses the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940."
+    }
+   ],
+   "action": "Investment advisers should review and evaluate existing proxy voting policies and client agreements to determine if alternative arrangements such as mirror or pass-through voting should be adopted in accordance with the SEC's guidance.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+   "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+   "source": "FCA",
+   "published_date": "2026-12-02T10:01:00+00:00",
+   "summary": "An FCA interim review reveals widespread poor practices and financial resilience weaknesses in the rapidly expanding claims management market since 2024. The study highlights aggressive motor finance and housing disrepair marketing, complex funding chains, and potential financial crime risks. The FCA invites feedback on the interim report by January 26, 2027, and plans to publish a final report in May 2027.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": "2027-01-26",
+   "frameworks": [],
+   "action": "Review claims management marketing practices and funding structures to prepare feedback on the interim report before 2027-01-26.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
+   "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
+   "source": "FCA",
+   "published_date": "2026-12-02T09:36:00+00:00",
+   "summary": "The FCA has updated rules and guidance to give firms more freedom to offer limited scope advice and tiered ongoing services for consumer financial decisions. These reforms aim to help institutions provide targeted support for pensions and investments while maintaining strong consumer protections. Additionally, the FCA and Financial Ombudsman Service have established aligned guidelines for handling complaints regarding these new advice services.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Consumer Duty",
+     "reason": "The announcement states that advice must still be suitable, clearly explained, and in customers' interests alongside strong consumer protections."
+    }
+   ],
+   "action": "Review the updated FCA rules and guidance regarding limited scope advice and targeted support to assess opportunities for offering tiered ongoing services while maintaining consumer protections.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
    "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
