@@ -1,6 +1,77 @@
 {
- "last_fetched_at": "2026-12-03T08:44:44.286205+00:00",
+ "last_fetched_at": "2026-12-04T15:42:15.874920+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "source": "SEC",
+   "published_date": "2026-12-04T13:55:00+00:00",
+   "summary": "The SEC announced that The Nasdaq Stock Market LLC will pay an $8 million civil penalty to settle charges that it failed to comply with Listing Rule 5101 when reviewing microcap IPO applications between January 1, 2024, and December 12, 2025. According to the order, Nasdaq approved 55 microcap IPO applications assessed as having a high risk of volatile trading without utilizing its discretionary authority to deny listings based on concerning activity and potential market manipulation indicators. Without admitting the findings, Nasdaq agreed to a cease-and-desist order, a censure, undertakings, and the monetary penalty for violating Section 19(g)(1) of the Exchange Act.",
+   "business_area": "資本市場與上市監管",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Exchange Act",
+     "reason": "The SEC found that Nasdaq violated Section 19(g)(1) of the Exchange Act by failing to comply with its own rules and the Securities Exchange Act of 1934."
+    }
+   ],
+   "action": "Review exchange listing review processes and discretionary enforcement of listing rules like Rule 5101 against the SEC's findings on microcap IPO applications.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "source": "SEC",
+   "published_date": "2026-12-04T11:47:02+00:00",
+   "summary": "The SEC announced fraud charges against Freedom Holding Corp. and its CEO Timur Turlov for allegedly misleading investors regarding the company's overseas brokerage business and access to U.S. securities. The complaint alleges that the defendants deceptively claimed to provide access to U.S. IPO shares, failed to execute billions of shares in trades, and listed non-existent securities on customer statements. The SEC is seeking permanent injunctions, disgorgement, civil penalties, and an officer-and-director bar against Turlov.",
+   "business_area": "市場行為與交易誠信",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Securities Act",
+     "reason": "The SEC's complaint charges Freedom and Turlov with violating the antifraud provisions of the Securities Act of 1933."
+    },
+    {
+     "name": "Exchange Act",
+     "reason": "The complaint charges the defendants under the Securities Exchange Act of 1934 and Turlov with violating Exchange Act Rule 13b2-2."
+    }
+   ],
+   "action": "Review public disclosures and overseas brokerage execution controls to ensure compliance with the antifraud provisions of the Securities Act of 1933 and the Securities Exchange Act of 1934.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
+   "title": "Globacap Limited enters liquidation",
+   "source": "FCA",
+   "published_date": "2026-12-04T10:02:00+00:00",
+   "summary": "Globacap Limited entered Creditors’ Voluntary Liquidation on 3 December 2026, with Paul Williams and James Sleight of PKF Littlejohn Advisory appointed as joint liquidators. The firm previously sold its core platform in 2025 and faced potential liabilities linked to technology services provided to firms associated with the Novus Black Fund. The FCA is working with the liquidators and the FSCS to ensure fair consumer treatment and determine compensation positions while the firm's affairs are wound down.",
+   "business_area": "審慎監管與資本要求",
+   "risk_level": "高",
+   "deadline": "2026-12-31",
+   "frameworks": [],
+   "action": "Review client exposures and potential compensation impacts related to Globacap Limited entering Creditors' Voluntary Liquidation by 2026-12-31.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+   "title": "Litigation funding: access to justice does not justify breaking the law",
+   "source": "FCA",
+   "published_date": "2026-12-03T10:00:00+00:00",
+   "summary": "The FCA highlights widespread weaknesses and suspected financial crime in third-party litigation funding and claims management markets. It warns that complex offshore funding structures, poor valuation practices, and unregistered entities expose investors and consumers to severe risks. The regulator is actively using its supervisory and enforcement powers, alongside inquiries into 900 Annex 1 firms, to disrupt harmful activities.",
+   "business_area": "洗錢防制與金融犯罪",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "AML (MLRs / BSA)",
+     "reason": "The text states that firms providing litigation funding 'may need to be registered with us for anti-money laundering/terrorist financing purposes – these are Annex 1 firms under the Money Laundering Regulations.'"
+    }
+   ],
+   "action": "Review counterparties' registration status under the Money Laundering Regulations and ensure compliance with AML requirements for Annex 1 activities.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
    "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
