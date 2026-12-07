@@ -1,6 +1,68 @@
 {
- "last_fetched_at": "2026-12-04T15:42:15.874920+00:00",
+ "last_fetched_at": "2026-12-07T20:33:34.861865+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "source": "SEC",
+   "published_date": "2026-12-07T17:58:00+00:00",
+   "summary": "The SEC charged an extradited Russian national for allegedly operating a $40 million fraudulent scheme using fake certificate of deposit websites targeting elderly investors. The complaint, filed in the U.S. District Court for the District of New Jersey, alleges violations of federal securities antifraud provisions. The enforcement action seeks permanent injunctions, disgorgement, and civil penalties alongside a parallel criminal case.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Securities Act",
+     "reason": "The complaint charges Slabenko with violations of the antifraud provisions of the Securities Act of 1933."
+    },
+    {
+     "name": "Exchange Act",
+     "reason": "The complaint charges Slabenko with violations of the antifraud provisions of the Securities Exchange Act of 1934."
+    }
+   ],
+   "action": "Review online retail investment product offerings and marketing controls to prevent fraudulent impersonation schemes violating Securities Act and Exchange Act antifraud provisions.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "source": "SEC",
+   "published_date": "2026-12-07T17:09:00+00:00",
+   "summary": "The SEC charged whiskey company Uncle Nearest, its co-founders, and its former CFO with fraudulently raising over $136 million from investors by artificially inflating revenues through improper accounting, short-term loans, and fictitious sales. The complaint alleges defendants provided false financial statements and reports showing over $275 million in revenues between 2019 and 2024, when actual gross revenues were less than half that amount. The SEC filed its complaint in the U.S. District Court for the Southern District of New York, charging violations of the antifraud provisions of the Securities Act of 1933 and the Securities Exchange Act of 1934.",
+   "business_area": "資本市場與上市監管",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Securities Act",
+     "reason": "The SEC's complaint charges the defendants with violations of the antifraud provisions of the Securities Act of 1933 in connection with the fraudulent offering and sale of securities to investors."
+    },
+    {
+     "name": "Exchange Act",
+     "reason": "The SEC's complaint charges the defendants with violations of the antifraud provisions of the Securities Exchange Act of 1934 and Exchange Act Rule 10b-5(b)."
+    }
+   ],
+   "action": "Review private placement and fundraising disclosure verification procedures to ensure revenue figures and financial statements provided to investors comply with the antifraud provisions of the Securities Act of 1933 and Securities Exchange Act of 1934.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+   "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+   "source": "FCA",
+   "published_date": "2026-12-07T08:34:00+00:00",
+   "summary": "The FCA and the Bank of England published a joint roadmap consisting of 18 initiatives to transform UK wholesale markets through tokenisation. The roadmap outlines regulatory clarity and market infrastructure support across the trade lifecycle, leveraging the Digital Securities Sandbox. Authorities will deliver a series of milestones over the next year covering prudential, safeguarding, collateral, and settlement themes.",
+   "business_area": "審慎監管與資本要求",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Crypto-asset regime",
+     "reason": "The text outlines a joint roadmap by the FCA and the Bank of England to support tokenisation across the trade lifecycle and utilize the Digital Securities Sandbox for digital securities."
+    }
+   ],
+   "action": "Review the joint roadmap of 18 initiatives and monitor upcoming milestones regarding prudential, safeguarding, and settlement themes for tokenised assets.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
    "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
