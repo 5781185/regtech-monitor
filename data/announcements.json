@@ -1,6 +1,41 @@
 {
- "last_fetched_at": "2026-12-07T20:33:34.861865+00:00",
+ "last_fetched_at": "2026-12-08T19:21:10.902107+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "source": "SEC",
+   "published_date": "2026-12-08T14:06:33+00:00",
+   "summary": "The SEC proposed amendments and a new rule to apply broker-dealer financial responsibility requirements to tokenized securities and non-security crypto assets. The proposal updates net capital, customer protection, books and records, reporting, notification, and securities count rules while establishing a specific customer protection rule for non-security crypto assets. The public comment period remains open for 60 days following publication in the Federal Register.",
+   "business_area": "审慎监管与资本要求",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Exchange Act",
+     "reason": "The text states that the proposed amendments and new rule are 'under the Securities Exchange Act of 1934'."
+    },
+    {
+     "name": "Crypto-asset regime",
+     "reason": "The text specifies the application of broker-dealer financial responsibility requirements to 'tokenized securities and non-security crypto assets'."
+    }
+   ],
+   "action": "Review the SEC proposal under the Securities Exchange Act of 1934 and prepare comments regarding net capital and customer protection requirements for crypto assets before the 60-day comment period expires.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "source": "SEC",
+   "published_date": "2026-12-08T12:10:05+00:00",
+   "summary": "The SEC announced enforcement charges against 26 individuals and 8 entities for cross-border fraud, ramp-and-dump schemes, misleading representations by intermediaries, and public company disclosure failures. The coordinated enforcement effort was spearheaded by the Division's Cross-Border Task Force to protect U.S. investors and markets from transnational misconduct. The actions target fraudulent trading schemes, gatekeeper failures, public-company audit shortcomings, and false regulatory filings.",
+   "business_area": "市場行為與交易誠信",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [],
+   "action": "Review cross-border operations, gatekeeper controls, and disclosure procedures to ensure compliance with federal securities laws enforced by the SEC's Cross-Border Task Force.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
    "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
