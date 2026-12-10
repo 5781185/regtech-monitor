@@ -1,6 +1,37 @@
 {
- "last_fetched_at": "2026-12-09T22:08:32.686706+00:00",
+ "last_fetched_at": "2026-12-10T23:46:44.191285+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "source": "SEC",
+   "published_date": "2026-12-10T14:57:00+00:00",
+   "summary": "The SEC proposed amendments to modernize the Investment Advisers Act recordkeeping rule to reflect modern business practices and technology. The proposal also introduces a targeted safe harbor for certain off-channel communications for investment advisers, broker-dealers, and other registrants. The public comment period is open for 60 days following publication in the Federal Register.",
+   "business_area": "審慎監管與資本要求",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Advisers Act / Investment Company Act",
+     "reason": "The text states the SEC 'proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940'."
+    }
+   ],
+   "action": "Review the proposed recordkeeping amendments and safe harbor conditions under the Investment Advisers Act to prepare a public comment before the 60-day deadline expires.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+   "title": "Making fca.org.uk simpler, clearer and easier to use",
+   "source": "FCA",
+   "published_date": "2026-12-10T10:00:00+00:00",
+   "summary": "The FCA is updating fca.org.uk with a new look, clearer search functions, and improved navigation starting in December. These changes aim to help users, including regulated firms, find important regulatory information and services more efficiently. The regulator is also seeking feedback from firms on their digital experience to continually improve its online services.",
+   "business_area": "監管政策與合規流程",
+   "risk_level": "低",
+   "deadline": null,
+   "frameworks": [],
+   "action": "No action required; for awareness only.",
+   "status": "todo"
+  },
   {
    "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
    "title": "Home and travel insurance: update on our commitments",
