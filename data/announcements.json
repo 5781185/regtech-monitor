@@ -1,6 +1,37 @@
 {
- "last_fetched_at": "2026-12-12T00:13:57.852440+00:00",
+ "last_fetched_at": "2026-12-15T03:15:57.363913+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "source": "SEC",
+   "published_date": "2026-12-14T16:45:00+00:00",
+   "summary": "The Securities and Exchange Commission approved the 2027 budget and related accounting support fee for the Public Company Accounting Oversight Board. The 2027 PCAOB budget totals $349.9 million, reflecting a 3.4% decrease from the previous year. The accounting support fee totals $333 million, with specific assessments allocated to public company issuers and brokers and dealers.",
+   "business_area": "審慎監管與資本要求",
+   "risk_level": "低",
+   "deadline": null,
+   "frameworks": [],
+   "action": "No action required; for awareness only.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+   "title": "FCA makes investment costs clearer and simpler",
+   "source": "FCA",
+   "published_date": "2026-12-14T09:34:00+00:00",
+   "summary": "The FCA is simplifying investment cost disclosure rules to give firms more flexibility in presenting information to customers. Under the reforms, consumers will receive clearer details regarding upfront costs, ongoing charges, and cash interest rates. Firms must continue to ensure compliance with Consumer Duty obligations to help customers understand product value.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Consumer Duty",
+     "reason": "The text explicitly states that firms remain responsible under the Consumer Duty for helping customers understand what they are getting and whether it is good value."
+    }
+   ],
+   "action": "Review current customer cost communications and disclosures to align with the FCA's simplified investment cost rules while maintaining Consumer Duty compliance.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
    "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
