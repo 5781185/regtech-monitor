@@ -1,6 +1,24 @@
 {
- "last_fetched_at": "2026-12-16T02:50:03.697485+00:00",
+ "last_fetched_at": "2026-12-16T17:49:15.149085+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "source": "SEC",
+   "published_date": "2026-12-16T14:30:24+00:00",
+   "summary": "The SEC announced settled charges against registered investment adviser RTW Investments LP for failing to file beneficial ownership statements on Schedule 13D during a contested director election at Masimo Corporation. RTW acquired significant stakes to influence corporate control while hedging its economic exposure with short positions, violating reporting requirements. The firm agreed to a cease-and-desist order and a $200,000 civil penalty.",
+   "business_area": "資本市場與上市監管",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Exchange Act",
+     "reason": "The SEC's order finds that RTW violated Section 13(d) of the Securities Exchange Act of 1934 and Rule 13d-1 thereunder by failing to file beneficial ownership statements on Schedule 13D."
+    }
+   ],
+   "action": "Review beneficial ownership reporting procedures for Schedule 13D filings to ensure compliance when acquiring stakes to influence corporate control.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
    "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
