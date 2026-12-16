@@ -1,6 +1,50 @@
 {
- "last_fetched_at": "2026-12-15T03:15:57.363913+00:00",
+ "last_fetched_at": "2026-12-16T02:50:03.697485+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "source": "SEC",
+   "published_date": "2026-12-15T18:00:14+00:00",
+   "summary": "Senior officials from the SEC, CFTC, FINRA, and NFA convened for an examinations summit to enhance regulatory harmonization and coordination. The agencies discussed their respective examination programs, areas of overlapping coverage, and joint planning processes to optimize resources and reduce burdens on firms. Participants committed to regular ongoing meetings and coordinated examinations of common interest under securities and commodities laws.",
+   "business_area": "審慎監管與資本要求",
+   "risk_level": "低",
+   "deadline": null,
+   "frameworks": [],
+   "action": "No action required; for awareness only.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration",
+   "title": "Medway Credit Union Limited enters administration",
+   "source": "FCA",
+   "published_date": "2026-12-15T14:33:00+00:00",
+   "summary": "Medway Credit Union Limited entered administration on 15 December 2026 and has ceased trading. Joint administrators from PKF Littlejohn Advisory LLP have been appointed to manage the affairs. The Financial Services Compensation Scheme is stepping in to protect members and return their funds by 24 December 2026.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": "2026-12-24",
+   "frameworks": [],
+   "action": "Ensure members are informed of the FSCS compensation process and monitor operations for potential fraud risks following the credit union's administration.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+   "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+   "source": "FCA",
+   "published_date": "2026-12-15T07:01:00+00:00",
+   "summary": "The FCA announced it will no longer defend legal challenges to the motor finance compensation scheme and has asked the court to stay litigation until 16 February 2027. Lenders will instead need to handle complaints under normal complaint-handling rules and the Consumer Duty, or through lender-specific voluntary redress programs. The regulator will also provide a further update by the end of January 2027 while closely supervising firms and expanding its motor finance supervisory and enforcement team.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": "2027-02-16",
+   "frameworks": [
+    {
+     "name": "Consumer Duty",
+     "reason": "The text states that 'Firms that do not wish to manage complaints in the more structured way we propose will need to resolve them in line with our complaint-handling rules and the Consumer Duty.'"
+    }
+   ],
+   "action": "Review complaint-handling processes and prepare to respond to motor finance complaints under normal rules or structured voluntary redress programs following the requested litigation stay until 2027-02-16.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
    "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
