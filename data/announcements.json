@@ -1,6 +1,32 @@
 {
- "last_fetched_at": "2026-12-16T17:49:15.149085+00:00",
+ "last_fetched_at": "2026-12-17T14:00:00.318263+00:00",
  "announcements": [
+  {
+   "url": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
+   "title": "Making mortgages fit real lives, for all of life",
+   "source": "FCA",
+   "published_date": "2026-12-17T09:06:00+00:00",
+   "summary": "The FCA published interim findings from its later life mortgages market study, highlighting the need for better consumer support, innovation, and choice regarding housing wealth in retirement. It also introduced changes to mortgage rules to give lenders greater flexibility in assessing affordability for non-standard applicants. Firms and organizations are encouraged to respond to the interim findings with evidence on innovation and regulatory barriers.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [],
+   "action": "Review the interim findings on later life mortgages and submit feedback or evidence regarding innovation and regulatory barriers to the FCA.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+   "title": "FCA confirms changes to help widen access to home ownership",
+   "source": "FCA",
+   "published_date": "2026-12-17T09:06:00+00:00",
+   "summary": "The FCA is implementing six immediate mortgage rule changes to provide lenders with greater flexibility for first-time buyers, older borrowers, and the self-employed. It also published an interim report on its later life mortgages market study, highlighting significant housing wealth among over-55s. Future consultations under the mortgage rule review will address later life lending and debt consolidation.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [],
+   "action": "Review updated FCA mortgage rules to determine whether to adopt the new lending flexibilities for non-traditional borrowers.",
+   "status": "todo"
+  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
    "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
