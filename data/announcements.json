@@ -1,6 +1,32 @@
 {
- "last_fetched_at": "2026-12-17T14:00:00.318263+00:00",
+ "last_fetched_at": "2026-12-18T13:40:29.897050+00:00",
  "announcements": [
+  {
+   "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+   "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+   "source": "FCA",
+   "published_date": "2026-12-18T11:27:00+00:00",
+   "summary": "The FCA has fined Equifax Limited £781,000 for allowing an unregulated overseas technology firm unauthorized access to UK consumer credit data. Equifax failed to verify agreements with an authorized claims management company, resulting in over 61,000 unauthorized credit record searches. This security failure exposed consumers to risks including fraud, identity theft, and personal data misuse.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [],
+   "action": "Review third-party data sharing controls and verification procedures for claims management companies to prevent unauthorized external access to consumer credit data.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance",
+   "title": "FCA acts to support consumers affected by invalid latent defects insurance",
+   "source": "FCA",
+   "published_date": "2026-12-18T10:24:00+00:00",
+   "summary": "The FCA is taking action to protect approximately 4,000 property owners affected by invalid latent defects insurance following the administration of BCR Legal Group. The regulator is working with insurers and the FSCS to arrange replacement cover and has updated its compensation rules to allow the FSCS to pay 100% of eligible claims instead of 90%. Additionally, the FCA and law enforcement arrested an individual on suspicion of fraud, money laundering, and FSMA breaches as part of ongoing investigations.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": "2026-12-18",
+   "frameworks": [],
+   "action": "Review building guarantee insurance policies and FSCS compensation rule changes to ensure readiness for the 100% payout rate taking effect on 2026-12-18.",
+   "status": "todo"
+  },
   {
    "url": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
    "title": "Making mortgages fit real lives, for all of life",
