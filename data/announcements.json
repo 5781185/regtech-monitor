@@ -1,6 +1,50 @@
 {
- "last_fetched_at": "2026-12-18T13:40:29.897050+00:00",
+ "last_fetched_at": "2026-12-19T12:58:34.877393+00:00",
  "announcements": [
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "source": "SEC",
+   "published_date": "2026-12-18T21:12:39+00:00",
+   "summary": "The SEC adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS to remove outdated regulatory restraints on U.S. equity markets. The rescission aims to enhance market competition, increase investor choice, and lower execution costs as markets have evolved since 2005. The amendments will become effective 180 days after publication in the Federal Register.",
+   "business_area": "資本市場與上市監管",
+   "risk_level": "中",
+   "deadline": null,
+   "frameworks": [
+    {
+     "name": "Exchange Act",
+     "reason": "The text states that the Commission adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS, which are rules promulgated under the Exchange Act."
+    }
+   ],
+   "action": "Monitor the Federal Register for the publication date of the Regulation NMS amendments and prepare trading systems for the removal of Rules 611 and 610(e) ahead of the 180-day effective date.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
+   "title": "FCA secures court order to shut down Beauforce Corporation Limited",
+   "source": "FCA",
+   "published_date": "2026-12-18T16:19:00+00:00",
+   "summary": "The FCA secured a court order to wind up Beauforce Corporation Limited after the firm continued providing unauthorized debt management services and failed to return client money following regulatory restrictions. The High Court appointed the Official Receiver as liquidator to oversee customer funds and insolvency proceedings. Affected consumers are advised to cancel direct payments to the firm, seek alternative debt advice, and contact the Official Receiver regarding held funds.",
+   "business_area": "消費者保護與產品行銷",
+   "risk_level": "高",
+   "deadline": null,
+   "frameworks": [],
+   "action": "Review client lists and payment channels to ensure no active dealings or direct debits remain with Beauforce Corporation Limited following its court-ordered winding up.",
+   "status": "todo"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "source": "SEC",
+   "published_date": "2026-12-18T13:50:00+00:00",
+   "summary": "The SEC's Division of Economic and Risk Analysis published updated statistics and data visualizations showing year-over-year growth in proceeds raised through IPOs and follow-on offerings during the first three quarters of 2026. The release includes interactive time series charts, pie charts, and heat maps detailing capital market trends, alongside two accompanying white papers. These resources aim to provide public insights into market dynamics and inform the Commission's rulemaking and oversight.",
+   "business_area": "資本市場與上市監管",
+   "risk_level": "低",
+   "deadline": null,
+   "frameworks": [],
+   "action": "No action required; for awareness only.",
+   "status": "todo"
+  },
   {
    "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
    "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
